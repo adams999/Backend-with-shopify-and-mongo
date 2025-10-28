@@ -1,0 +1,42 @@
+{
+  "specialization": {
+  },
+  "middleware": {
+    "static": {
+      "module": {
+        "arguments": [
+          "path:./.build"
+        ]
+      }
+    },
+    "router": {
+      "module": {
+        "arguments": [
+          {
+            "directory": "path:./app/controllers"
+          }
+        ]
+      }
+    },
+    "response-sender": {
+      "enabled": true,
+      "priority": 80,
+      "route": "/api",
+      "module": {
+        "name": "path:./app/lib/response/responseAppender"
+      }
+    },
+    "authenticationWeb": {
+      "enabled": true,
+      "priority": 100,
+      "route": "\/api\/v1\/web((?!$))((?!\/root\/))((?!\/users\/sign-up))((?!\/users\/sign-in))((?!\/users\/verify-email))((?!\/products\/create-single-product))((?!\/products\/update-single-product))((?!\/accounts\/account-by-domain))((?!\/streams\/get-single-stream))((?!\/products\/delete-from-store))((?!\/orders\/create-order))((?!\/plans\/get-plans))((?!\/plans\/create-plans))((?!\/players\/countries))((?!\/players\/states))((?!\/players\/cities))((?!\/users\/redeem-referral-code))((?!\/contact-us\/send-contact-us-email))((?!\/accounts\/create-account))((?!\/accounts\/check-shop-connection))((?!\/accounts\/disconnect-shop))((?!\/accounts\/shop-access-token))((?!\/products\/create-products))((?!\/users\/forgot-password))((?!\/users\/reset-password))((?!\/streams\/create-custom-stream))((?!\/users\/check-web-hook))((?!\/plans\/get-plan-by-user))((?!\/daily-stats\/get-daily-updates))((?!\/leadsForm\/submit-leads-form))((?!\/users\/check-user-exists))((?!\/stripe-hooks\/charge-failed))((?!\/accounts\/restart-account))*",
+      "module": {
+        "name": "path:./app/lib/auth"
+      }
+    }
+  },
+  "app": {
+    "url": "",
+    "jwtSecret": "ThisIsSimustream"
+  }
+}

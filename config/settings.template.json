@@ -1,0 +1,19 @@
+
+{
+    "base_path": "https://api-v1.simustream.com",
+    "aws_access_key_id": "YOUR_AWS_ACCESS_KEY_ID",
+    "aws_secret_access_key": "YOUR_AWS_SECRET_ACCESS_KEY",
+    "aws_region": "us-east-1",
+    "aws_path":"YOUR_AWS_API_GATEWAY_URL",
+    "youtube_api_url": "https://www.googleapis.com/youtube/v3",
+    "youtube_api_key": "YOUR_YOUTUBE_API_KEY",
+    "dashboard_url" : "https://test.simustream.com",
+    "data_base_url": "mongodb://localhost:27017/simustream-web",
+    "postmark_client_id" : "YOUR_POSTMARK_CLIENT_ID",
+    "stripe_secret_key": "YOUR_STRIPE_SECRET_KEY",
+    "stripe_secret_test_key": "YOUR_STRIPE_TEST_SECRET_KEY",
+    "email_id": "hello@simustream.com",
+    "isTestMode":false,
+    "shouldRunDBInitScript":false,
+    "proPlanId":"YOUR_PRO_PLAN_ID"
+}
